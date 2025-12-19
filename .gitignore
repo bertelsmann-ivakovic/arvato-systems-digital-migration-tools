@@ -1,0 +1,9 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/Arvato.Migration.Tools/bin/Debug/net8.0
+/Arvato.Migration.Tools/obj
+/ConsoleApp1/bin/Debug/net8.0
+/ConsoleApp1/obj
